@@ -57,7 +57,7 @@
 ⟢(•(oo)•)→ SRWE (Simple Runtime Window Editor) — Resize and reposition windows
 ⟝→ https://github.com/dtgDTGdtg/SRWE
 
-⟢(•(oo)•)→ Ultimate-ASI-Loader — Adds ASI plugin loading functionality
+⟢(•(oo)•)→ Ultimate ASI Loader — Adds ASI plugin loading functionality
 ⟝→ https://github.com/ThirteenAG/Ultimate-ASI-Loader
 
 ⟢(•(oo)•)→ Unison.SF2 — Pure, SC-55-like correctness
