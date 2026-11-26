@@ -10,7 +10,7 @@ Notes:
 • Shader Tools (ReShade) → picture only
 • Audio tools (VirtualMIDISynth, SoundFonts) → MIDI only
 • Wrappers (dgVoodoo2, DXWnd, DDrawCompat, DXVK) → compatibility only
-• Patchers / Shims (Lame Patcher, dinputto8, ASI Loader) → compatibility only
+• Patchers / Shims (Lame Patcher, dinputto8, Ultimate ASI Loader) → compatibility only
 • Codecs (K-Lite Codec Pack) → Video and sound playback only
 • Lossless Scaling ↔ ShaderGlass do not work well together; choose one path
 • SRWE is the primary Windows‑side window manager and scaler
@@ -184,8 +184,8 @@ Description: Tool for resizing, repositioning, and border‑taming stubborn apps
 → Save profiles for convenience
 
 
-⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ THIRTEENAG ULTIMATE ASI LOADER
-Description: A DLL file that adds ASI plugin loading functionality to games
+⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ ULTIMATE ASI LOADER
+Description: ThirteenAG's Ultimate ASI Loader is DLL file that adds ASI plugin loading functionality to games.  
 → Copy the correct DLL into the game folder
   • Usually named dinput8.dll, but may vary with game
 → Copy the game specific ASI files into the game folder and configure the plugin
