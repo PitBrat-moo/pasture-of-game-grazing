@@ -185,7 +185,7 @@ Description: Tool for resizing, repositioning, and border‑taming stubborn apps
 
 
 ⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ ULTIMATE ASI LOADER (THIRTEENAG)
-Description: ThirteenAG's Ultimate ASI Loader is DLL file that adds ASI plugin loading functionality to games.  
-→ Copy the correct DLL into the game folder
-  • Usually named dinput8.dll, but may vary with game
+Description: ThirteenAG's Ultimate ASI Loader is a DLL file that adds ASI plugin loading functionality to games  
+→ Copy the correct DLL (32 or 64 bit) into the game folder
+  • Usually, dinput8.dll works as the file name, but it may vary with each game
 → Copy the game specific ASI files into the game folder and configure the plugin
