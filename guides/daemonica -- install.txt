@@ -1,0 +1,245 @@
+Daemonica
+
+A clean, stable setup guide for Daemonica on modern Windows systems
+
+Note: There is a bug in the game that can create a softlock condition which requires reverting to an earlier save.
+      See the KNOWN ISSUES section located at the end of this guide.
+
+
+))(~~~~~~~~~~(()
+INSTALLATION
+(()~~~~~~~~~~))(
+
+⟝⟜⟝  wrappers · scaling · shading · MIDI · pacing graze in → pasture‑toolshed.txt  ⟞⟟⟞
+⟝→ https://github.com/PitBrat-moo/pasture-of-game-grazing/blob/main/guides/pasture‑toolshed.txt
+
+See the PATCHES & MODS section later in this guide for game specific file links.
+
+Recommended Presentation
+------------------------
+
+• dgVoodoo
+• 2880x2160
+• 4:3 aspect ratio
+• No Widescreen & FOV Fix
+
+Provides the best balance of:
+  • Stability
+  • High-resolution rendering
+  • Proper HUD scaling
+  • Proper map scaling
+  • Readable text overlays
+
+
+Windows 10/11 Installation
+------------------------------
+
+Notes: Only 800x600, 1024x768 and 1280x1024 are selectable in the video options. 
+       For other resolutions, use dgVoodoo or the Widescreen & FOV Fix.
+
+Install Daemonica
+Apply the 1.1 patch (only for the English version)
+Apply the 4GB patch to enable the LAA flag on the game executables:
+  maindata.dae
+  Daemonica.exe
+  Daemonica-AltFont.exe
+
+(Optional) Enable Widescreen & FOV Support
+  Note: The HUD does not scale and remains locked to the left and right edges of the screen.
+        Text overlays do not scale and are locked to the upper left corner.
+        A green tint covers parts of the map that would normally remain offscreen.
+        Some resolutions, like 2880x2160, are not supported using this method. 
+        Use dgVoodoo for proper HUD scaling at higher resolutions.
+        
+  Install ThirteenAG's Ultimate ASI Loader
+    Copy the 32 bit dinput8.dll into the game folder, and rename it winmm.dll
+  Install the Widescreen & FOV Fix
+    Copy DaemonicaWidescreenFix.asi and DaemonicaWidescreenFix.ini into the game folder
+  Set the resolution and FOV
+    Edit DaemonicaWidescreenFix.ini in Notepad
+
+(Optional) Install dgVoodoo
+  Note:
+    dgVoodoo provides superior results compared to the Widescreen & FOV Fix.
+    At high resolutions such as 2880x2160:
+      • HUD scales correctly
+      • Map scales correctly
+      • Text overlays scale correctly
+    This behavior preserves the original interface layout while allowing higher-resolution rendering.
+  
+  Copy these file to the game folder
+    dgvoodoo.conf
+    dgvoodooCpl.exe
+    MS\x86\D3D9.dll
+    MS\x86\D3DImm.dll
+    MS\x86\DDraw.dll
+
+
+DGVOODOO CONFIGURATION 
+----------------------
+
+• General  
+  → Appearance: Windowed    
+  → Scaling: Unspecified  
+  → Keep window aspect ratio: Disabled
+  → Capture mouse: Disabled  
+  → Center app window: Enabled
+• DirectX  
+  → VRAM: 256 MB (favor stability)  
+  → Filtering: Force point sampled  
+  → Mipmapping: App driven  
+  → Resolution: 1600x1200 (4:3 is stable ; 2880x2160 for higher resolution)
+  → Application controlled fullscreen: Disabled (required to prevent crash) 
+  → Disable Alt‑Enter: Disabled (required to prevent crash)  
+  → Antialiasing (MSAA): App driven
+  → Force vSync: Enabled  
+  → Fast video memory access: Disabled  
+  → dgVoodoo Watermark: Disabled  
+• GeneralExt
+  → Borderless: Enabled
+  → FPS limit: Unlimited (limiting FPS cause flickering)
+  → Resampling: N/A
+   
+   
+GPU CONTROL PANEL SETTINGS
+--------------------------
+
+Any GPU:
+  Anisotropic Filtering: 16x
+  Vertical Sync: Disabled (Only Enabled in dgVoodoo)
+
+NVIDIA:
+  FXAA: Off (blurs textures)
+  AA Gamma Correction: On
+  AA Mode: Override any application setting
+  AA Setting: 8x
+  AA Transparency: 4x-8x
+  Low Latency Mode: Off
+  Max Frame Rate: Off 
+  MFAA: Off
+  Anisotropic Sample Optimization: Off
+  Negative LOD Bias: Clamp
+  Texture Filtering Quality: High Quality
+  Texture Filtering Trilinear Optimization: Off
+
+  
+<>>------------------><<
+STARTUP ROUTINE
+>><------------------<<>
+• Select Sound Playback Device
+• (Optional) Attach Controller  
+• Launch Daemonica.exe or Daemonica-AltFont.exe
+• Avoid Alt+Tab during gameplay
+• Play
+
+
+())~~~~~~~~~~)((
+END INSTALLATION
+)((~~~~~~~~~~())
+
+
+PATCHES & MODS
+--------------
+
+Daemonica Patch 1.1
+https://www.patches-scrolls.de/patch/1093/7/
+daemonica-udapte-11.zip
+
+Daemonica - Widescreen & FOV Fix 1.1
+https://community.pcgamingwiki.com/files/file/3605-daemonica-widescreen-fov-fix/
+Daemonica - Widescreen & FOV Fix v1.1.rar
+
+
+TWEAKS & FIXES
+--------------
+
+- Crash on startup
+  The game crashes on startup with the message Error E2000: D3D Error: D3DERR_NOTAVAILABLE, or with the error Malfunction W-2113929204: Unnamed Error no. -2113929204 (the error hash is {289a12fb-10fd-bb5b-3edc-4567046643a5}).
+  This is a DirectX-related error.
+
+  Fix 1:
+    Press Alt+Enter after the first logo appears, and then click the game window until it opens fullscreen.
+    This is only required once, the game will launch correctly afterward.
+
+  Fix 2:
+    Edit daemonica.cfg
+    Open <path-to-game>\Data\daemonica.cfg.
+    Change the videomode value to a number greater than 8.
+
+
+/==\__==\---\__==\---\_
+G A M E   C O N T R O L S
+\__==\---\__==\---/==/
+
+/==\______________________________/==\
+K E Y B O A R D   C O N T R O L S
+\==/______________________________\==/
+
+Space ..................... Defence / Close story screen
+D ......................... Diary
+I ......................... Inventory
+M ......................... Map
+F1 ........................ Help
+F5 ........................ Quick Save
+F8 ........................ Quick Load
+F12 ....................... Screenshot
+Left / Right Arrows ....... Rotate camera
+Up / Down Arrows .......... Zoom camera
+Esc ....................... Show Menu 
+  
+Mouse Wheel ............... Zoom in / back away
+Middle MB + Mouse Wheel ... Camera Rotation
+
+CONTEXT-SENSITIVE CURSOR ICONS
+
+Left Mouse Button
+
+Open Cursor ............. Walk (double-click to run)
+Red Cursor .............. Impassable area
+Right Arrow ............. Exit location
+Crossed Swords .......... Attack
+Hand (Palm Down) ........ Pick up object
+Hand (Palm Up) .......... Use object
+Eye ..................... Examine object
+Mouth ................... Talk to character
+
+Right Mouse Button
+
+Crossed Swords .......... Secondary attack
+                          (becomes available later)
+
+Altars:
+  Left MB ................. Next symbol
+  Right MB ................ Confirm symbol
+  
+Inventory:
+  Left MB
+    Potion Bottle ......... Concoct potion from selected herbs
+    Map ................... Shows map
+    Book .................. Show diary
+    Hand .................. Take object out of inventory    
+  Left MB / Right MB 
+    Herb # ................ Add herb for concoction / Remove herb from concoction 
+  
+HUD:
+  Left MB 
+    Compass ............... Toggle world map display
+    INV ................... Open inventory
+    Bag ................... Use object on level / [double click for use object]
+    Left / Right Arrows ... Previous / Next object
+    
+    
+KNOWN ISSUES
+-----------
+
+- The mouse cursor may disappear after Alt+Tab.
+
+  Workaround:
+  Press Enter to restore the game's original display mode,
+  or restart the game.
+
+  Recommendation:
+  Avoid Alt+Tab during gameplay.
+
+- ⚠️ Bug  Alert ⚠️ Filling an empty bucket with water from a well may sometimes result in the alchemical tools disappearing from the inventory, and an empty bucket appearing in addition to the full one.
+  🟢 Workaround 🟢 The only way to bypass the bug is by loading a savegame from an earlier point. Save often.
