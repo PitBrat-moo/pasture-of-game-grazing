@@ -121,6 +121,7 @@ STARTUP ROUTINE
 • (Optional) Launch Lossless Scaling  
 • Launch Mistmare
 • (Optional) Activate Lossless Scaling
+• Avoid Alt+Tab during gameplay
 • Play
 
 
