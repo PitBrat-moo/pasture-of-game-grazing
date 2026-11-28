@@ -49,7 +49,7 @@ Apply the 4GB patch to enable the LAA flag on the game executables:
         Text overlays do not scale and are locked to the upper left corner.
         A green tint covers parts of the map that would normally remain offscreen.
         Some resolutions, like 2880x2160, are not supported using this method. 
-        Use dgVoodoo for proper HUD scaling at higher resolutions.
+        Use dgVoodoo instead for proper HUD scaling at higher resolutions.
         
   Install ThirteenAG's Ultimate ASI Loader
     Copy the 32 bit dinput8.dll into the game folder, and rename it winmm.dll
