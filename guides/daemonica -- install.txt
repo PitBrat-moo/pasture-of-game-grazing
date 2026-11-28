@@ -175,7 +175,7 @@ G A M E   C O N T R O L S
 K E Y B O A R D   C O N T R O L S
 \==/______________________________\==/
 
-Space ..................... Defence / Close story screen
+Space ..................... Defence 
 D ......................... Diary
 I ......................... Inventory
 M ......................... Map
