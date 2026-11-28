@@ -1,0 +1,220 @@
+Gangland
+
+A clean, stable setup guide for Gangland on modern Windows systems
+
+))(~~~~~~~~~~(()
+INSTALLATION
+(()~~~~~~~~~~))(
+
+⟝⟜⟝  wrappers · scaling · shading · MIDI · pacing graze in → pasture‑toolshed.txt  ⟞⟟⟞
+⟝→ https://github.com/PitBrat-moo/pasture-of-game-grazing/blob/main/guides/pasture‑toolshed.txt
+
+See the PATCHES and CUSTOM ENHANCEMENTS sections later in this guide for game specific file links.
+
+
+Windows 10/11 Installation
+--------------------------
+
+Warning: ⚠️ When installing from disk, replace the game executable with the fixed executable before launching to avoid installing Starforce. ⚠️
+
+Note: OpenGL renderer is limited to 16:9 resolutions up to 1280 pixels in width. 
+      Direct3D renderer supports all resolutions reported by the graphics driver.
+
+Install the game - Full Installation.
+Apply the official Gangland v1.4.0 Patch.
+Replace the original GANGLAND.EXE file with the No-CD fixed executable.
+Apply the 4GB patch to enable the LAA flag on the fixed game executable.
+
+Install dgVoodoo
+    Copy these file to ..\Gangland\
+      dgvoodoo.conf
+      dgvoodooCpl.exe
+      MS\x86\D3D8.dll
+      MS\x86\D3DImm.dll
+      MS\x86\DDraw.dll
+
+
+DGVOODOO CONFIGURATION 
+----------------------
+
+• General  
+  → Appearance: Fullscreen (or Windowed)    
+  → Scaling: Unspecified  
+  → Keep window aspect ratio: Enabled
+  → Capture mouse: Disabled  
+  → Center app window: Enabled
+• DirectX  
+  → VRAM: 256 MB (favor stability)  
+  → Filtering: App driven  
+  → Mipmapping: App driven  
+  → Resolution: Unforced
+  → Application controlled fullscreen: Disabled  
+  → Disable Alt‑Enter: Disabled
+  → Antialiasing (MSAA): App driven
+  → Force vSync: Enabled  
+  → Fast video memory access: Disabled  
+  → dgVoodoo Watermark: Disabled  
+• GeneralExt
+  → Borderless: Enabled
+  → FPS limit:  (favor stability)
+  → Resampling: Bicubic (or Lanczos)
+
+
+GPU CONTROL PANEL SETTINGS
+--------------------------
+
+Any GPU:
+  Anisotropic Filtering: 16x
+  Vertical Sync: Disabled (Only Enabled in dgVoodoo)
+
+NVIDIA:
+  FXAA: Off (blurs textures)
+  AA Gamma Correction: On
+  AA Mode: Override any application setting
+  AA Setting: 8x
+  AA Transparency: 4x-8x
+  Low Latency Mode: Off
+  Max Frame Rate: Off (Prefer dgVoodoo FPS limit)
+  MFAA: Off
+  Anisotropic Sample Optimization: Off
+  Negative LOD Bias: Clamp
+  Texture Filtering Quality: High Quality
+  Texture Filtering Trilinear Optimization: Off
+
+
+LOSSLESS SCALING (OPTIONAL) 
+---------------------------  
+Notes:  
+  • Upscaling with Lossless Scaling is visually superior to SRWE.
+  • The game already runs at very high framerates on modern hardware.
+  • Lossless Scaling Frame Generation is optional and generally provides little benefit compared to native rendering.
+  
+• Frame Generations Type: Off  
+• Capture API: WGC   
+• Queue target: 0 (1 for compatibility)  
+• Clip cursor: Off (optional)  
+• Adjust cursor speed: Off (optional)  
+• Scaling Type: Sharp Bilinear
+• Rendering Sync Mode: Default  
+• Max frame latency: 2  
+• G‑Sync support: ON  
+
+
+<>>------------------><<
+STARTUP ROUTINE
+>><------------------<<>
+• Select Sound Playback Device
+• (Optional) Attach Controller  
+• (Optional) Launch Lossless Scaling  
+• Launch Gangland
+• (Optional) Activate Lossless Scaling
+• Play
+
+
+())~~~~~~~~~~)((
+END INSTALLATION
+)((~~~~~~~~~~())
+
+PATCHES
+-------
+
+Gangland: Trouble in Paradise
+https://www.patches-scrolls.de/patch/1800/7/
+gangland_1_4.zip
+
+
+TWEAKS & FIXES
+--------------
+
+The game crashes when joining a multiplayer game.
+1.) For person joining, Add new OUTBOUND rule in windows firewall, blocking all connections to the program gangland.exe (main directory)
+
+2.) Load up tunngle (or whatever you use to play LAN network) and load up gangland and tell friend to host game in lan
+
+3.) Press Multiplayer >> Join game (for person joining), wait for it to load, then alt-tab and disable windows firewall rule, come back in and refresh lan and your DONE.
+
+You must re-enable this rule anytime you click join-game from main menu.
+
+
+With Aspect ratios above 21:9, the HUD is too far to the left and right of the screen. At resolutions above 1600p, the text and icons become too small.
+  Prefer a 21:9 aspect ratio (3840x1600 resolution).
+  The upscaled 2160p resolution will be:
+    5184x2160 (upscaled 21:9 borderless)
+    Or
+    5190x2189 (upscaled 21:9 with Windows borders)
+
+
+/==\__==\---\__==\---\_
+G A M E   C O N T R O L S
+\__==\---\__==\---/==/
+
+/==\______________________________/==\
+K E Y B O A R D   C O N T R O L S
+\==/______________________________\==/
+
+  ....CHARACTER CONTROL..... 
+A .......................... Turn selected character left
+D .......................... Turn selected character right
+W .......................... Turn selected character forward
+S .......................... Turn selected character backward
+Q .......................... Show Stamina
+E .......................... Use med-kit
+R .......................... Reload
+
+  .....VEHICLE CONTROL......
+A .......................... Turn Left
+D .......................... Turn Right
+W .......................... Accelerate
+S .......................... Brake / Reverse
+E .......................... Toggle Rotation
+
+  .....GENERAL CONTROL......
+V .......................... Rotate Camera 90° Clockwise
+B .......................... Rotate Camera 90° Counter-Clockwise
+PgUp ....................... Master Volume Up
+PgDn ....................... Master Volume Down
+Z+Left-Click ............... Force Select
+G .......................... Toggle Boss Detail View
+X .......................... Toggle Bullet Type
+P .......................... Pause
+Left Windows ............... Delay Commands
+M .......................... Move Camera To Last Action
+N .......................... Move Camera To Main Safehouse
+
+  ......OTHER CONTROL.......
+Alt+Move Mouse ............. Rotate Camera
+Space+Move Mouse ........... Move Camera
+Ctrl+Right-Click ........... Force Attack
+Shift+Left-Click ........... Toggle Select
+Ctrl+1-9 ................... Define Group
+1-9 ........................ Select Group
+F1-F5 ...................... Context Buttons (Function Bar)
+Tab ........................ Show Game Statistics
+
+
+
+FUNCTION BAR (context sensitive):
+  F1 ......................... Use Med Kit | Lock Door | Shut & Lock Business | All Leave Vehicle
+  F2 ......................... Reload | Go to the Mattresses
+  F3 ......................... Crouch/Stand | Put out Contract
+  F4 ......................... Pri./Sec. Weapon | Toggle auto-fire (whole family) | Toggle Liquor Sales
+  F5 ......................... Toggle Auto-fire | Toggle Recruitment | Individual Leave Vehicle
+  F6-F8 ...................... Toggle Recruitment | Individual Leave Vehicle
+  F9-F12 ..................... Individual Leave Vehicle
+
+
+KNOWN ISSUES
+------------
+
+The game crashes after explosions and long gameplay likely due to a memory leak.
+
+Alt+Enter crashes the game.
+
+Alt+Tab may cause the Windows cursor to become hidden. Before switching
+focus away from the game, move the cursor to the right edge of the game
+window. After switching focus, move the mouse to the right and click on
+an area outside the game window. The desktop cursor will reappear. 
+The in-game cursor remains functional.
+
+Returning to the main menu may occasionally result in an oversized mouse cursor.
+Loading a game restores the cursor to its normal size.
