@@ -335,14 +335,6 @@ Clock Corner .............. Combat shortcut display
 Face Between Bars ......... Toggle Utility Belt
 
 
-NOTES
-
-• W/A/S/D controls change in Combat Mode.
-• Point-and-click movement remains available even with keyboard controls.
-• Combat mode activates automatically when engaging enemies.
-• Some controls are unavailable in Free Camera mode.
-
-
 SYSTEM CONTROLS
 
 R Shift+Q .................. Increase Gamma
@@ -350,6 +342,14 @@ R Shift+A .................. Decrease Gamma
 R Ctrl+F1 - F10 ............ Load from slot 1-10
 R Shift+R Ctrl+F1 - F10 .... Save to Slot 1-10 
 Pause ...................... Pause/Unpause Game
+
+
+NOTES
+
+• W/A/S/D controls change in Combat Mode.
+• Point-and-click movement remains available even with keyboard controls.
+• Combat mode activates automatically when engaging enemies.
+• Some controls are unavailable in Free Camera mode.
 
 
 KNOWN ISSUES
