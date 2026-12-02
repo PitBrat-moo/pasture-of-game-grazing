@@ -12,6 +12,7 @@ Notes:
 • Wrappers (dgVoodoo2, DXWnd, DDrawCompat, DXVK) → compatibility only
 • Patchers / Shims (Lame Patcher, dinputto8, Ultimate ASI Loader) → compatibility only
 • Codecs (K-Lite Codec Pack) → Video and sound playback only
+• Libraries (NVIDIA PhysX, DSOAL) → compatibility only 
 • Lossless Scaling ↔ ShaderGlass do not work well together; choose one path
 • SRWE is the primary Windows‑side window manager and scaler
   → It moves offscreen windows, overrides always‑on‑top conflicts, and is required for ShaderGlass custom scaling
@@ -42,11 +43,6 @@ Description: Fixes compatibility and performance issues with the DirectX 1-7 gra
 → Copy ddraw.dll to the game install folder where the main executable (.exe) file resides
 
 
-⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ dinputto8
-Description: Improves compatibility in games using DirectInput 1-7 (dinput.dll) 
-→ Copy the dinput.dll file into the folder of a DirectInput 1-7 program or game  
-
-
 ⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ dgVoodoo2
 Description: Wrapper that converts DirectX 1–7 and Glide calls into Direct3D 11/12 so legacy games run correctly. Fixes broken rendering, missing textures, color corruption, and scaling issues
 → Install dgVoodoo (latest version)
@@ -63,6 +59,16 @@ Description: Wrapper that converts DirectX 1–7 and Glide calls into Direct3D 1
     → Disable Alt‑Enter: Enabled
     → dgVoodoo Watermark: Disabled
 → Note: To access extended menus → right-click dgVoodoo Control Panel window → Show all sections of the configuration: Enabled  
+
+
+⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ dinputto8
+Description: Improves compatibility in games using DirectInput 1-7 (dinput.dll) 
+→ Copy the dinput.dll file into the folder of a DirectInput 1-7 program or game  
+
+
+⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ DSOAL
+Description: Allows DirectSound applications to enable their DirectSound3D acceleration path, and turn on EAX. Translates DirectSound calls to OpenAL.
+→ Copy dsound.dll, 32 bit or 64 bit depending on the application, into the folder that contains the application executable.
 
 
 ⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ DXVK
@@ -131,6 +137,9 @@ Notes:
 → Max frame latency: 2 **general default**
   • G-Sync support: ON
   
+⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ NVIDIA PhysX Legacy System Software 9.13.0604
+Description: PhysX libraries for games released around the end of 2007. If a game works correctly with PhysX System Software 9.12.0613, but not with later versions, then the legacy installer is required.
+→ Run the installer to complete setup.
 
 ⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ RESHADE
 Description: Advanced Post‑Processing Injector for Games

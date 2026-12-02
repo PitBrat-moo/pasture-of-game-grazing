@@ -20,12 +20,15 @@
 ⟢(•(oo)•)→ DDrawCompat 
 ⟝→ https://github.com/narzoul/DDrawCompat
 
-⟢(•(oo)•)→ dinputto8 — DirectInput 1-7 to 8 wrapper
-⟝→ https://github.com/elishacloud/dinputto8
-
 ⟢(•(oo)•)→ dgVoodoo — Wrapper for rendering stability on modern Windows  
 ⟝→ https://dege.freeweb.hu/dgVoodoo2/  
 ⟝→ https://github.com/dege-diosg/dgVoodoo2/releases
+
+⟢(•(oo)•)→ dinputto8 — DirectInput 1-7 to 8 wrapper
+⟝→ https://github.com/elishacloud/dinputto8
+
+⟢(•(oo)•)→ DSOAL  
+⟝→ https://github.com/kcat/dsoal
 
 ⟢(•(oo)•)→ DXVK — A D3D 8/9/10/11 translation layer for running 3D applications with the Vulkan API
 ⟝→ https://github.com/doitsujin/dxvk
@@ -44,6 +47,10 @@
 
 ⟢(•(oo)•)→ Lossless Scaling — Exact, artifact‑free scaling and frame generation  
 ⟝→ https://losslessscaling.com/
+
+⟢(•(oo)•)→ NVIDIA PhysX Legacy System Software 9.13.0604
+⟝→ https://www.nvidia.com/en-us/drivers/physx/physx-9-13-0604-legacy-driver/
+⟝→ https://archive.org/details/Nvidia-physx-9.13.0604
 
 ⟢(•(oo)•)→ ReShade — Shader injection 
 ⟝→ https://reshade.me/
