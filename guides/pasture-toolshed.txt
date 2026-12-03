@@ -136,10 +136,12 @@ Notes:
 → Rendering Sync Mode: Default **vsync for troubleshooting**
 → Max frame latency: 2 **general default**
   • G-Sync support: ON
+
   
-⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ NVIDIA PhysX Legacy System Software 9.13.0604
-Description: PhysX libraries for games released around the end of 2007. If a game works correctly with PhysX System Software 9.12.0613, but not with later versions, then the legacy installer is required.
+⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ NVIDIA PhysX Legacy System Software 9.12.0613
+Description: PhysX libraries for games released around the end of 2007. 
 → Run the installer to complete setup.
+
 
 ⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ RESHADE
 Description: Advanced Post‑Processing Injector for Games

@@ -48,9 +48,9 @@
 ⟢(•(oo)•)→ Lossless Scaling — Exact, artifact‑free scaling and frame generation  
 ⟝→ https://losslessscaling.com/
 
-⟢(•(oo)•)→ NVIDIA PhysX Legacy System Software 9.13.0604
-⟝→ https://www.nvidia.com/en-us/drivers/physx/physx-9-13-0604-legacy-driver/
-⟝→ https://archive.org/details/Nvidia-physx-9.13.0604
+⟢(•(oo)•)→ NVIDIA PhysX Legacy System Software 9.12.1031
+⟝→ https://www.nvidia.com/en-us/drivers/physx/9_12_1031/physx-9-12-1031-legacy-driver/
+⟝→ https://archive.org/download/nvidia-driver-archive/Windows/9.12.0613/
 
 ⟢(•(oo)•)→ ReShade — Shader injection 
 ⟝→ https://reshade.me/
