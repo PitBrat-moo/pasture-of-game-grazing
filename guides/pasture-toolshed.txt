@@ -138,7 +138,7 @@ Notes:
   • G-Sync support: ON
 
   
-⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ NVIDIA PhysX Legacy System Software 9.12.0613
+⎯(ᶜᵒʷ•ᵔ)⎯─◐◑◒◓─ NVIDIA PhysX Legacy System Software 9.13.0604
 Description: PhysX libraries for games released around the end of 2007. 
 → Run the installer to complete setup.
 
