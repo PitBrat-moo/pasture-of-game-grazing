@@ -44,7 +44,6 @@ The game is not recommended in native fullscreen mode. Use DXWnd to force window
 
 ## Enhancements (Optional)
 
-- RTX HDR
 - Driver-level anisotropic filtering (16x)
 - Higher display resolutions through DXWnd window scaling
 
