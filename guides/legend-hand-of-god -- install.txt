@@ -1,0 +1,315 @@
+Legend - Hand of God
+
+A clean, stable setup guide for Legend - Hand of God on modern Windows systems
+
+Modern Windows Status:
+Playable with DXWnd.
+
+Recommended:
+  Use DXWnd to force windowed mode.
+
+Avoid:
+  Native renderer fullscreen (severe strobing and low effective framerate)
+  dgVoodoo, DXVK (broken character animations)
+  WineD3D (broken model rendering)
+
+
+RECOMMENDED CONFIGURATION
+-------------------------
+
+• Patch 1.03 Beta
+• NVIDIA PhysX Legacy Software 9.13.0604
+• 4GB Patch
+• Disable Fullscreen Optimizations
+• DXWnd (Windowed Mode)
+• 3840x2160
+• 16:9 Aspect Ratio
+
+  
+))(~~~~~~~~~~(()
+INSTALLATION
+(()~~~~~~~~~~))(
+
+⟝⟜⟝  wrappers · scaling · shading · MIDI · pacing graze in → pasture‑toolshed.txt  ⟞⟟⟞
+⟝→ https://github.com/PitBrat-moo/pasture-of-game-grazing/blob/main/guides/pasture‑toolshed.txt
+
+See the PATCHES & MODS section later in this guide for game specific file links.
+
+
+Windows 10/11 Installation
+------------------------------
+
+Install the game Legend - Hand of God.
+
+Apply the 1.03 beta patch (recommended).
+
+Note:
+  The retail release incorrectly reports that the disc is not inserted
+  on modern Windows systems. The 1.03 beta patch removes the TAGES DRM
+  dependency and allows the game to launch without installing legacy
+  TAGES drivers.
+
+Install NVIDIA PhysX Legacy System Software 9.13.0604 only after applying the patch.
+  If the PhysX Legacy Software is already installed, uninstall it and then reinstall it. Repair is not sufficient.
+  
+Apply the 4GB patch to enable the LAA flag on the game executable:
+  ..\Legend - Hand of God\legend.exe
+
+In the game folder, right-click on legend.exe, select Properties, go to the Compatibility tab, and check "Disable fullscreen optimizations".
+
+Configure the game settings.
+Note: Parts of the HUD and videos are stretched at aspect ratios other than 4:3. 
+      2048x1536 is the highest 4:3 resolution surfaced in Graphic Options.
+      Stretching is minimal at a 16:9 aspect ratio and text scales correctly.
+  Launch Starter.exe located in the game folder.
+  Go to the Graphics Options tab and configure the game settings.
+    Fullscreen mode: Enabled
+    Display Grass: Enabled
+    Anti-aliasing: Enabled
+    Water Reflections: Enabled
+    Ultra HDR: Enabled
+    Anisotropic Filtering: Enabled
+    Shadow quality: High
+    Texture quality: High
+    Resolution: 3840x2160 (use the same values for DXWnd)
+    Aspect Ratio: 16:9
+  Go to the Main Menu tab and select Save Settings and Exit.
+
+Configure DXWnd:
+  DXWnd → Edit → Add
+    Main → 
+      Name: Legend - Hand of God
+      Path: <path to game>\legend.exe
+      Launch: <path to game>\legend.exe
+      Early hook: Enabled
+      Run in Window: Enabled
+      Desktop center: Enabled
+      Window initial position & size →
+        W: 3840 (matches Graphics Options)
+        H: 2160 (matches Graphics Options)
+    Hook →
+      Hook enabled: Enabled
+    OK
+    File → Save 
+  
+   
+GPU CONTROL PANEL SETTINGS
+--------------------------
+
+Any GPU:
+  Anisotropic Filtering: 16x
+  Vertical Sync: Enabled (Only Enabled in GPU Control Panel)
+
+NVIDIA:
+  FXAA: Off (blurs textures)
+  AA Gamma Correction: On
+  AA Mode: Override any application setting
+  AA Setting: 8x
+  AA Transparency: 4x-8x
+  Low Latency Mode: Off
+  Max Frame Rate: Off 
+  MFAA: Off
+  Anisotropic Sample Optimization: Off
+  Negative LOD Bias: Clamp
+  Texture Filtering Quality: High Quality
+  Texture Filtering Trilinear Optimization: Off
+
+  
+<>>------------------><<
+STARTUP ROUTINE
+>><------------------<<>
+• Select Sound Playback Device
+• (Optional) Attach Controller  
+• Launch DXWnd
+• Launch Legend - Hand of God via legend.exe
+• Play
+
+
+())~~~~~~~~~~)((
+END INSTALLATION
+)((~~~~~~~~~~())
+
+
+PATCHES & MODS
+--------------
+
+Legend - Hand of God Patch 1.03 beta
+Note: Requires installing PhysX Legacy Software after applying the patch.
+https://www.patches-scrolls.de/patch/2438/7/46066/download
+legend_physx103.zip
+
+(Obsolete) Legend - Hand of God Patch 1.01
+Note: Use the 1.03 Beta patch instead.
+      Adds Tages DRM protection. Not compatible with Windows 11.
+      Converts the game to German.
+https://www.patches-scrolls.de/patch/2438/7/
+legend_hog_patch101.zip
+
+
+TWEAKS & FIXES
+--------------
+
+- Retail version wrongly reports that the disc is not inserted.
+  Apply the 1.03 beta patch to remove TAGES DRM protection.
+  
+- Crash on startup with the message "startup reset failed".
+  Disable Fullscreen Optimizations in the compatibility settings of Legend.exe (right-click -> properties) in the game folder.
+  
+- The game may fail to load graphics options and use default settings instead.
+  Configuration files are read from the folder:
+    %USERPROFILE%\Documents\Legend - Hand of God\
+     
+  The configuration file Options.dat is written to the folder specified in the registry:
+    HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders.
+  If the Personal value is not %USERPROFILE%\Documents
+    Copy and replace Options.dat from the folder specified by Personal into %USERPROFILE%\Documents\Legend - Hand of God\.
+  The game will now load the correct graphics options.
+  
+- Installing RAD Video Tools and K-Lite Codec Pack is recommended for correct video playback.
+
+
+/==\__==\---\__==\---\_
+G A M E   C O N T R O L S
+\__==\---\__==\---/==/
+
+/==\______________________________/==\
+K E Y B O A R D   C O N T R O L S
+\==/______________________________\==/
+
+Left MB .................. Move
+                           Interact
+                           Attack
+                           Hold to continuously attack selected enemy
+
+Right MB ................. Attack Only
+
+Middle MB ................ Hold to rotate camera
+
+Mouse Wheel .............. Zoom Camera
+
+Left / Right Arrow ....... Rotate Camera
+Up / Down Arrow .......... Zoom Camera
+
+Esc ...................... Game Menu
+                           Skip Dialogue
+
+Shift (hold) ............. Stand Still While Attacking
+                           Compare Selected Inventory Item
+
+Backspace ................ Toggle Alternate Weapon Set
+
+1 – 0 .................... Skill Shortcuts
+                           Assign:
+                             Hover mouse over skill
+                             Press desired number key
+
+Space .................... Use Healing Potion
+Enter .................... Use Mana Potion
+
+I / C .................... Character Screen
+                           Inventory
+
+S / T .................... Skill Trees
+
+Q / M .................... Quest Log
+
+K ........................ Default View
+
+Tab ...................... Hide / Show Mini Map
+
+Alt (hold) ............... Show Items on Ground
+
+A ........................ Pick Up All Items
+
+F1 ....................... Hide GUI
+
+F5 ....................... Save Game
+
+PrtScn ................... Screenshot
+
+                            
+/==\______________________________________/==\
+I N V E N T O R Y
+\==/______________________________________\==/
+
+Middle MB ................ Equip Selected Item
+
+Shift (hold) ............. Compare Selected Item
+                           Against Equipped Item
+
+Left MB + Drag ........... Equip Item
+                           Move Item
+                           Buy Item
+                           Sell Item
+
+Right MB ................. Drop Item
+
+
+/==\______________________________________/==\
+C O M B A T
+\==/______________________________________\==/
+
+Left MB .................. Move into Combat Range
+                           Attack Selected Enemy
+
+Right MB ................. Attack Without Auto-Move
+
+Shift + Attack ........... Ranged Attack While Standing Still
+
+Backspace ................ Swap Between Weapon Sets
+
+Space .................... Healing Potion
+
+Enter .................... Mana Potion
+
+1 – 0 .................... Select Assigned Combat Skills
+
+
+/==\______________________________________/==\
+W O R L D
+\==/______________________________________\==/
+
+Left MB .................. Talk to NPC
+
+Left MB .................. Activate Doorways
+
+Left MB .................. Use Stairs
+
+Left MB .................. Activate Runestones
+
+Left MB .................. Travel Through Portal Runes
+
+Tab ...................... Mini Map
+
+Q / M .................... Quest Log
+
+Alt (hold) ............... Reveal Loot on Ground
+
+A ........................ Collect Nearby Loot
+
+Notes:
+Controls named in Keyboard Options but not implemented in game  
+• Ctrl (hold) .............. Walk
+• P ........................ Pause
+
+  
+KNOWN ISSUES
+------------
+
+- Native fullscreen rendering is effectively unplayable.
+
+  Symptoms:
+    • Extremely low effective framerate.
+    • Severe black and white frame strobing.
+    • Video playback issues.
+    • Rapid focus oscillation.
+
+  Workaround:
+    • Use DXWnd to force windowed mode.
+  
+- Character animations are broken when using dgVoodoo and DXVK. WineD3D breaks models.
+    • Use DXWnd to force windowed mode.
+  
+- Crash after the game loses focus when playing in fullscreen mode.
+    • Use DXWnd to force windowed mode.
+
