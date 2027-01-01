@@ -150,12 +150,14 @@ Note:
   Playing in -windowed mode using the native renderer results in flashing white triangles appearing during gameplay.
   Use dgVoodoo to play in windowed mode.
   
+
 Force Anti-aliasing (AA) via nvidiaProfileInspector (only available on Geforce GPUs)
   Enable x2, x4 and additional methods on Nvidia hardware via nvidiaProfileInspector's DX9 compatibility flag 0x00000041 (MSAA, TrSSAA, SGSSAA).
 
+
 Game crashes when playing with high graphics settings
   Apply the 4GB patch to drakensang.exe to make the game Large Address Aware and prevent crashes.
-  
+
 
 /==\__==\---\__==\---\_
 G A M E   C O N T R O L S
@@ -373,4 +375,5 @@ KNOWN ISSUES
 
 Playing in -windowed mode using the native renderer results in flashing artifacts appearing during gameplay.
   Use dgVoodoo to play in windowed mode.
+
 
