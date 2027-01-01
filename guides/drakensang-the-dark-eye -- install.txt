@@ -45,7 +45,7 @@ Manually set the resolution
     Width="5040" Height="2160"
 
 Install dgVoodoo
-    Copy these file to ..\Mistmare\
+    Copy these file to ..\Drakensang\
       dgvoodoo.conf
       dgvoodooCpl.exe
       MS\x86\D3D9.dll
