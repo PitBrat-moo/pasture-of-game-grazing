@@ -31,6 +31,14 @@ Apply the 4GB patch to enable the LAA flag on the game executable:
   ..\Drakensang\drakensang.exe
      
  
+Install dgVoodoo
+    Copy these file to ..\Drakensang\
+      dgvoodoo.conf
+      dgvoodooCpl.exe
+      MS\x86\D3D9.dll
+      MS\x86\D3DImm.dll
+
+
 Start the game and configure options to create the profile file:
   %USERPROFILE%\Documents\Drakensang\profiles\default\profile.xml
   
@@ -44,15 +52,8 @@ Manually set the resolution
   Open profile.xml in notepad and edit the values:
     Width="5040" Height="2160"
 
-Install dgVoodoo
-    Copy these file to ..\Drakensang\
-      dgvoodoo.conf
-      dgvoodooCpl.exe
-      MS\x86\D3D9.dll
-      MS\x86\D3DImm.dll
 
-
-DGVOODOO CONFIGURATION 
+GVOODOO CONFIGURATION 
 ----------------------
 
 • General  
@@ -88,7 +89,7 @@ NVIDIA:
   FXAA: Off (blurs textures)
   AA Gamma Correction: On
   AA Mode: Override any application setting
-  AA Setting: 8x
+  AA Setting: 4x
   AA Transparency: 4x-8x
   Low Latency Mode: Off
   Max Frame Rate: Off 
@@ -97,7 +98,8 @@ NVIDIA:
   Negative LOD Bias: Clamp
   Texture Filtering Quality: High Quality
   Texture Filtering Trilinear Optimization: N/A
-
+  Vertical sync: On
+  
 
 nvidiaProfileInspector:
   Antialiasing compatability: 0x00000041
