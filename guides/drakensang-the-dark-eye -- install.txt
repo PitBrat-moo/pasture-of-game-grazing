@@ -1,0 +1,374 @@
+Drakensang - The Dark Eye
+
+A clean, stable setup guide for Drakensang - The Dark Eye on modern Windows systems
+
+
+RECOMMENDED CONFIGURATION
+-------------------------
+
+• 4GB Patch
+• 5040x2160
+• 21:9 Aspect Ratio
+• dgVoodoo Windowed mode
+
+  
+))(~~~~~~~~~~(()
+INSTALLATION
+(()~~~~~~~~~~))(
+
+⟝⟜⟝  wrappers · scaling · shading · MIDI · pacing graze in → pasture‑toolshed.txt  ⟞⟟⟞
+⟝→ https://github.com/PitBrat-moo/pasture-of-game-grazing/blob/main/guides/pasture‑toolshed.txt
+
+See the PATCHES & MODS section later in this guide for game specific file links.
+
+
+Windows 10/11 Installation
+------------------------------
+
+Install the game Drakensang - The Dark Eye.
+
+Apply the 4GB patch to enable the LAA flag on the game executable:
+  ..\Drakensang\drakensang.exe
+     
+ 
+Start the game and configure options to create the profile file:
+  %USERPROFILE%\Documents\Drakensang\profiles\default\profile.xml
+  
+Manually set the resolution
+  Note: 
+    Ultrawide resolutions are Hor+ with proper HUD scaling.
+    The HUD is bound to the left and ride sides of the screen.
+    Videos are fullscreen at 21:9; playback is otherwise Vert- and letterboxed.
+    A 21:9 aspect ratio balances viewing area, HUD legibility, and video playback.
+    
+  Open profile.xml in notepad and edit the values:
+    Width="5040" Height="2160"
+
+Install dgVoodoo
+    Copy these file to ..\Mistmare\
+      dgvoodoo.conf
+      dgvoodooCpl.exe
+      MS\x86\D3D9.dll
+      MS\x86\D3DImm.dll
+
+
+DGVOODOO CONFIGURATION 
+----------------------
+
+• General  
+  → Appearance: Windowed    
+  → Scaling: Unspecified  
+  → Keep window aspect ratio: Enabled
+  → Capture mouse: Disabled  
+  → Center app window: Enabled
+• DirectX  
+  → VRAM: 2048 MB   
+  → Filtering: App driven  
+  → Mipmapping: App driven  
+  → Resolution: Unforced
+  → Application controlled fullscreen: Disabled  
+  → Disable Alt‑Enter: Disabled   
+  → Antialiasing (MSAA): App driven
+  → Force vSync: Disabled 
+  → Fast video memory access: Disabled  
+  → dgVoodoo Watermark: Disabled  
+• GeneralExt
+  → Borderless: Enabled
+  → FPS limit: Unlimited
+  → Resampling: N/A
+
+GPU CONTROL PANEL SETTINGS
+--------------------------
+
+Any GPU:
+  Anisotropic Filtering: 16x
+  Vertical Sync: Enabled (Only Enabled in GPU Control Panel)
+
+NVIDIA:
+  FXAA: Off (blurs textures)
+  AA Gamma Correction: On
+  AA Mode: Override any application setting
+  AA Setting: 8x
+  AA Transparency: 4x-8x
+  Low Latency Mode: Off
+  Max Frame Rate: Off 
+  MFAA: Off
+  Anisotropic Sample Optimization: Off
+  Negative LOD Bias: Clamp
+  Texture Filtering Quality: High Quality
+  Texture Filtering Trilinear Optimization: N/A
+
+
+nvidiaProfileInspector:
+  Antialiasing compatability: 0x00000041
+  Antialiasing - Behavior Flags: Treat 'Override any application setting' as 'Enhance the application setting'
+  Antialiasing - Mode: Enhance the application setting
+  Antialiasing - Setting: 4x [4x Multisampling]
+  Antialiasing - Transparency Multisampling: Enabled
+  Antialiasing - Transparency Supersampling: 2x Supersampling 
+
+  
+<>>------------------><<
+STARTUP ROUTINE
+>><------------------<<>
+• Select Sound Playback Device
+• (Optional) Attach Controller  
+• Launch The Dark Eye - Drakensang 
+• Play
+
+
+())~~~~~~~~~~)((
+END INSTALLATION
+)((~~~~~~~~~~())
+
+
+PATCHES & MODS
+--------------
+
+The Eye of the Goddess 1.1.6
+https://www.dsa-drakensang.de/?go=dlfile&id=60
+dadg-1.1.6_2017-04-29.7z
+
+No-Intro (Skip Startup - Splash Videos)
+https://www.nexusmods.com/drakensang/mods/8?tab=files
+DNo-IntroFix-8-0-1-1743649383.zip
+
+
+TWEAKS & FIXES  
+--------------  
+
+Command Line Options:	
+	-windowed
+	-novideo
+	-noborder
+	-autoconfig
+	-d3d9
+
+Note:
+  Playing in -windowed mode using the native renderer results in flashing white triangles appearing during gameplay.
+  Use dgVoodoo to play in windowed mode.
+  
+Force Anti-aliasing (AA) via nvidiaProfileInspector (only available on Geforce GPUs)
+  Enable x2, x4 and additional methods on Nvidia hardware via nvidiaProfileInspector's DX9 compatibility flag 0x00000041 (MSAA, TrSSAA, SGSSAA).
+
+Game crashes when playing with high graphics settings
+  Apply the 4GB patch to drakensang.exe to make the game Large Address Aware and prevent crashes.
+  
+
+/==\__==\---\__==\---\_
+G A M E   C O N T R O L S
+\__==\---\__==\---/==/
+
+/==\______________________________/==\
+K E Y B O A R D   C O N T R O L S
+\==/______________________________\==/
+
+W ....................... Move Forward
+S ....................... Move Backward
+A ....................... Move Left
+D ....................... Move Right
+
+Space ................... Pause Combat / Pause Game
+
+Left MB ................. Move Party
+                           Attack Enemy
+                           Interact
+                           Talk
+                           Use Exit
+                           Loot
+
+Right MB ................ Context Menu
+                           Character Commands
+                           Skill Commands
+                           Item Information
+                           Rotate Camera (hold)
+                           
+Middle MB (hold) ........ Pan Camera
+
+Wheel Up ................ Zoom In
+Wheel Down .............. Zoom Out
+
+Q ....................... Rotate left
+E ....................... Rotate right
+
+1 ....................... Quickslot 1
+2 ....................... Quickslot 2
+3 ....................... Quickslot 3
+4 ....................... Quickslot 4
+5 ....................... Quickslot 5
+6 ....................... Quickslot 6
+7 ....................... Quickslot 7
+8 ....................... Quickslot 8
+9 ....................... Quickslot 9
+0 ....................... Quickslot 10
+
+I ....................... Inventory
+T ....................... Talents
+C ....................... Combat Talents
+V ....................... Special Abilities
+P ....................... Spells
+R ....................... Recipe Book
+
+K ....................... Console / Message Log
+L ....................... Quest Book
+
+M ....................... Environment Map
+N ....................... World Map
+
+J ....................... Tactics (aggressive / passive)
+O ....................... Overhead Display (Health / Damage)
+, ....................... Toggle Mini-map
+
+. ....................... Select All Characters
+Tab ..................... Select Next Character
+
+F1 ...................... Select Character 1
+F2 ...................... Select Character 2
+F3 ...................... Select Character 3
+F4 ...................... Select Character 4
+
+F5 ...................... Quick Save
+F8 ...................... Quick Load
+F9 ...................... Load Last Save
+
+Page Up ................. Previous bar
+Page Down ............... Next bar
+
+Esc ..................... Game Menu
+                           Settings
+                           Save / Load
+                           Exit / Close
+
+Num 0 ................... Screenshot
+
+Ctrl + Left MB .......... Select / Deselect Individual Character
+
+/==\______________________________________/==\
+P A R T Y   C O N T R O L
+\==/______________________________________\==/
+
+Left MB ................. Select Character
+
+Double Left MB .......... Select Entire Party
+
+Ctrl + Left MB .......... Add / Remove Character from Selection
+                           
+Drag Selection Box ...... Select Multiple Characters
+
+Character Portrait ...... Select Party Member
+
+Sword Icon .............. Active Combat Mode
+Shield Icon ............. Passive Combat Mode
+
+Party Button ............ Select Entire Party
+
+Movement Modes:
+  Run ................... Default Travel Mode
+  Walk .................. Slow Movement
+  Sneak ................. Reduced Visibility
+
+
+/==\______________________________________/==\
+C O M B A T
+\==/______________________________________\==/
+
+Left MB ................. Attack Target
+
+Right MB ................ Combat Context Menu
+
+Quickslots (1–0) ........ Activate:
+                           • Spells
+                           • Special Skills
+                           • Potions
+                           • Summons
+                           • Items
+
+Ctrl + Skill ............ Queue Skills and Actions
+
+Space ................... Pause Combat
+
+Active Mode ............. Character attacks automatically
+
+Passive Mode ............ Character defends only
+
+
+/==\______________________________________/==\
+M A P S   &   J O U R N A L
+\==/______________________________________\==/
+
+M ....................... Environment Map
+
+N ....................... World Map
+
+L ....................... Quest Book
+
+K ....................... Console / Dialogue Log
+
+World Map:
+  Left MB ............... Travel Destination
+  Left MB (hold) ........ Drag Map
+
+Wheel Up ................ Zoom In
+Wheel Down .............. Zoom Out
+
+Num + ................... Zoom In Map
+Num - ................... Zoom Out Map   
+
+
+/==\______________________________________/==\
+I N V E N T O R Y
+\==/______________________________________\==/
+
+I ....................... Inventory
+
+Left MB + Drag .......... Move Item
+                           Equip Item
+                           Transfer Item
+
+Right MB ................ Item Information
+
+Inventory Portraits ..... Transfer Item
+                           Between Characters
+
+Quest Items ............. Stored Separately
+                           Do Not Occupy Inventory Space
+
+
+/==\______________________________________/==\
+G A T H E R I N G   &   I N T E R A C T I O N
+\==/______________________________________\==/
+
+Left MB ................. Harvest Plant
+                           Gather Resource
+                           Open Chest
+                           Activate Object
+
+Right MB ................ Special Action Menu
+
+Examples:
+  • Pick Locks
+  • Disarm Traps
+  • Pick Pockets
+  • Skin Animals
+  • Harvest Materials
+
+Map Discovery:
+  • Streetwise .......... Merchants / Important NPCs
+  • Survival ............ Plants / Animals
+  • Dwarfnose ........... Hidden Entrances
+  • Perception .......... Traps / Hidden Objects
+
+
+RESOURCES
+---------
+
+JOG's Drakensang Corner
+http://mods.jo-ge.net/dsa4/index.htm
+
+
+KNOWN ISSUES
+------------
+
+Playing in -windowed mode using the native renderer results in flashing artifacts appearing during gameplay.
+  Use dgVoodoo to play in windowed mode.
+
